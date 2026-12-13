@@ -7,6 +7,10 @@ We followed a chain of cause and effect: **ocean buoys in the Pacific → El Ni�
 - **Live app:** [bana212-elnino-la-rain.streamlit.app](https://bana212-elnino-la-rain.streamlit.app)
 - **Team code and saved models:** [github.com/wddcd/bana212-elnino-la-rain](https://github.com/wddcd/bana212-elnino-la-rain)
 
+![Summary slide: the buoys give LA a head start](summary_slide.png)
+
+*Summary slide from my part of the final presentation.*
+
 ## Questions we answered
 
 1. How do ocean and air conditions in the Pacific differ between El Niño, La Niña and normal months?
@@ -35,7 +39,8 @@ We followed a chain of cause and effect: **ocean buoys in the Pacific → El Ni�
 
 - **El Niño and La Niña are mirror images.** Sea temperature and air temperature differ strongly between the two (about 1.3–1.4 standard deviations); humidity barely changes.
 - **Buoys give an early signal.** A month's buoy data is ready about a month before NOAA can publish that month's index. Three or more months ahead, our buoy model beat the "same as last month" baseline in the 1995–98 test and called the 1997 El Niño.
-- **El Niño falls usually mean wet LA winters.** After an El Niño fall, LA had a wetter-than-usual winter about 2 times in 3, against a bit under half after other falls, and clearly more days with 1 inch of rain or more, the days that cause flooding.
+- **El Niño falls usually mean wet LA winters.** After an El Niño fall, LA had a wetter-than-usual winter **65% of the time vs 45%** after other falls, and about **50% more heavy-rain days** (1 inch or more), the days that cause flooding. Most fall between December and March.
+- **Winter 2026–27:** this fall's strong El Niño (ONI +2.46) points to an **86% chance of a storm-heavy winter** in LA (95% range: 56–98%). Odds, not a promise.
 - **But not always.** 2015–16 was a strong El Niño and still a dry winter in LA.
 
 ## Tools
@@ -48,4 +53,4 @@ Open the notebook in Google Colab and choose **Runtime → Run all**. It downloa
 
 ## Team
 
-Team 6, BANA 212, UC Irvine Paul Merage School of Business. My part: the closing presentation and report sections.
+Team 6, BANA 212, UC Irvine Paul Merage School of Business. My part: the closing presentation (limits, conclusions and recommendations) and the matching report sections.
